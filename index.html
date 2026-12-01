@@ -991,16 +991,16 @@ function gtag_report_conversion(url) {
                         </div>
                         <div class="py-4 space-y-3.5 text-xs sm:text-sm">
                             <div class="flex justify-between text-brand-slate">
-                                <span>片面プリント(単色/A4内)</span>
-                                <span class="font-bold text-brand-dark">+ 250円～ / 枚</span>
+                                <span>片面プリント(単色シルク/1箇所)</span>
+                                <span class="font-bold text-brand-dark">+ 300円～ / 枚</span>
                             </div>
                             <div class="flex justify-between text-brand-slate">
-                                <span>片面プリント(フルカラー/A4内)</span>
-                                <span class="font-bold text-brand-dark">+ 350円～ / 枚</span>
+                                <span>前面プリント(フルカラー/A4まで)</span>
+                                <span class="font-bold text-brand-dark">+ 400〜600円 / 枚</span>
                             </div>
                             <div class="flex justify-between text-brand-accent font-semibold pt-2 border-t border-dashed border-brand-water">
                                 <span>背面（背中）にプリント追加</span>
-                                <span>胸価格 + 500円～ / 枚</span>
+                                <span>+ 1,200円～ / 枚（A3超は1,500円）</span>
                             </div>
                         </div>
                     </div>
@@ -1018,16 +1018,16 @@ function gtag_report_conversion(url) {
                         </div>
                         <div class="py-4 space-y-3.5 text-xs sm:text-sm">
                             <div class="flex justify-between text-brand-slate">
-                                <span>片面プリント(単色/A4内)</span>
-                                <span class="font-bold text-brand-dark">+ 250円～ / 枚</span>
+                                <span>片面プリント(単色シルク/1箇所)</span>
+                                <span class="font-bold text-brand-dark">+ 300円～ / 枚</span>
                             </div>
                             <div class="flex justify-between text-brand-slate">
-                                <span>片面プリント(フルカラー/A4内)</span>
-                                <span class="font-bold text-brand-dark">+ 350円～ / 枚</span>
+                                <span>前面プリント(フルカラー/A4まで)</span>
+                                <span class="font-bold text-brand-dark">+ 400〜600円 / 枚</span>
                             </div>
                             <div class="flex justify-between text-brand-accent font-semibold pt-2 border-t border-dashed border-brand-water">
                                 <span>背面（背中）にプリント追加</span>
-                                <span>胸価格 + 500円～ / 枚</span>
+                                <span>+ 1,200円～ / 枚（A3超は1,500円）</span>
                             </div>
                         </div>
                     </div>
@@ -1045,16 +1045,16 @@ function gtag_report_conversion(url) {
                         </div>
                         <div class="py-4 space-y-3.5 text-xs sm:text-sm">
                             <div class="flex justify-between text-brand-slate">
-                                <span>片面プリント(単色/A4内)</span>
-                                <span class="font-bold text-brand-dark">+ 250円～ / 枚</span>
+                                <span>片面プリント(単色シルク/1箇所)</span>
+                                <span class="font-bold text-brand-dark">+ 300円～ / 枚</span>
                             </div>
                             <div class="flex justify-between text-brand-slate">
-                                <span>片面プリント(フルカラー/A4内)</span>
-                                <span class="font-bold text-brand-dark">+ 350円～ / 枚</span>
+                                <span>前面プリント(フルカラー/A4まで)</span>
+                                <span class="font-bold text-brand-dark">+ 400〜600円 / 枚</span>
                             </div>
                             <div class="flex justify-between text-brand-accent font-semibold pt-2 border-t border-dashed border-brand-water">
                                 <span>背面（背中）にプリント追加</span>
-                                <span>胸価格 + 500円～ / 枚</span>
+                                <span>+ 1,200円～ / 枚（A3超は1,500円）</span>
                             </div>
                         </div>
                     </div>
@@ -1220,17 +1220,17 @@ function gtag_report_conversion(url) {
                                 <span>プリント方法を選ぶ</span>
                             </label>
                             <div class="grid grid-cols-3 gap-2">
-                                <button type="button" onclick="selectPrintType('dtf', 350)" id="print-dtf" class="print-btn border border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
+                                <button type="button" onclick="selectPrintType('dtf')" id="print-dtf" class="print-btn border border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
                                     <span class="text-xs font-bold block text-brand-dark">フルカラー(DTF)</span>
-                                    <span class="text-[10px] text-brand-slate">基本: 350円～</span>
+                                    <span class="text-[10px] text-brand-slate">前面: 400円～</span>
                                 </button>
-                                <button type="button" onclick="selectPrintType('inkjet', 350)" id="print-inkjet" class="print-btn border border-slate-200 hover:border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
+                                <button type="button" onclick="selectPrintType('inkjet')" id="print-inkjet" class="print-btn border border-slate-200 hover:border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
                                     <span class="text-xs font-bold block text-brand-dark">インクジェット</span>
-                                    <span class="text-[10px] text-brand-slate">基本: 350円～</span>
+                                    <span class="text-[10px] text-brand-slate">前面: 400円～</span>
                                 </button>
-                                <button type="button" onclick="selectPrintType('silk', 250)" id="print-silk" class="print-btn border border-slate-200 hover:border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
+                                <button type="button" onclick="selectPrintType('silk')" id="print-silk" class="print-btn border border-slate-200 hover:border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
                                     <span class="text-xs font-bold block text-brand-dark">単色(シルク)</span>
-                                    <span class="text-[10px] text-brand-slate">基本: 250円～</span>
+                                    <span class="text-[10px] text-brand-slate">1箇所: 300円</span>
                                 </button>
                             </div>
                         </div>
@@ -1243,41 +1243,43 @@ function gtag_report_conversion(url) {
                             <div class="grid grid-cols-3 gap-2">
                                 <button type="button" onclick="selectPosition('front')" id="pos-front" class="pos-btn border border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
                                     <span class="text-xs font-bold block text-brand-dark">胸のみ（前面）</span>
-                                    <span class="text-[10px] text-brand-slate">追加料金なし</span>
+                                    <span class="text-[10px] text-brand-slate" id="pos-front-note">400円～/枚</span>
                                 </button>
                                 <button type="button" onclick="selectPosition('back')" id="pos-back" class="pos-btn border border-slate-200 hover:border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
                                     <span class="text-xs font-bold block text-brand-dark">背中のみ</span>
-                                    <span class="text-[10px] text-brand-slate">追加料金なし</span>
+                                    <span class="text-[10px] text-brand-slate" id="pos-back-note">1,200円～/枚</span>
                                 </button>
                                 <button type="button" onclick="selectPosition('both')" id="pos-both" class="pos-btn border border-slate-200 hover:border-brand-sky bg-white p-2.5 rounded-xl text-center transition-all focus:outline-none">
                                     <span class="text-xs font-bold block text-brand-dark">前面 ＋ 背中</span>
-                                    <span class="text-[10px] text-brand-accent font-bold">+ 500円～/枚</span>
+                                    <span class="text-[10px] text-brand-accent font-bold" id="pos-both-note">1,600円～/枚</span>
                                 </button>
                             </div>
                         </div>
 
                         <div>
-                            <label for="size-select" class="block text-sm font-bold text-brand-dark mb-2 flex items-center gap-1.5">
+                            <label for="front-size-select" class="block text-sm font-bold text-brand-dark mb-2 flex items-center gap-1.5">
                                 <span class="bg-brand-sky text-white rounded-full w-5 h-5 inline-flex items-center justify-center text-xs">4</span>
                                 <span>サイズ指定</span>
                             </label>
                             <div class="space-y-1.5">
-                                <select id="size-select" onchange="changeSizeSelect()" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-sky focus:outline-none bg-white text-brand-dark text-sm font-bold transition-all">
-                                    <option value="10x10" data-price="0">10cm x 10cm 以内 （＋0円）</option>
-                                    <option value="15x15" data-price="0">15cm x 15cm 以内 (A5) （＋0円）</option>
-                                    <option value="20x10" data-price="0">20cm x 10cm 以内 （＋0円）</option>
-                                    <option value="20x20" data-price="100" selected>20cm x 20cm 以内 (A4) （＋100円）</option>
-                                    <option value="25x13" data-price="220">25cm x 13cm 以内 （＋220円）</option>
-                                    <option value="25x25" data-price="220">25cm x 25cm 以内 (A4) （＋220円）</option>
-                                    <option value="30x10" data-price="340">30cm x 10cm 以内 （＋340円）</option>
-                                    <option value="30x20" data-price="340">30cm x 20cm 以内 (A4) （＋340円）</option>
-                                    <option value="30x30" data-price="850">30cm x 30cm 以内 (A3) （＋850円）</option>
-                                    <option value="35x10" data-price="850">35cm x 10cm 以内 （＋850円）</option>
-                                    <option value="35x20" data-price="850">35cm x 20cm 以内 (A3) （＋850円）</option>
-                                    <option value="35x35" data-price="850">35cm x 35cm 以内 (A3) （＋850円）</option>
-                                    <option value="40x40" data-price="1150">40cm x 40cm 以内 (A3超・特大) （＋1,150円）</option>
-                                </select>
-                                <p class="text-[11px] text-brand-slate font-semibold">※選択したサイズに応じてオプション料金が自動加算されます</p>
+                                <div id="front-size-wrap">
+                                    <span class="block text-[11px] font-bold text-brand-slate mb-1">前面のプリントサイズ</span>
+                                    <select id="front-size-select" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-sky focus:outline-none bg-white text-brand-dark text-sm font-bold transition-all">
+                                        <option value="10x10" data-price="400">10cm x 10cm 以内（胸のワンポイント） 400円</option>
+                                        <option value="15x15" data-price="400">15cm x 15cm 以内 (A5) 400円</option>
+                                        <option value="20x20" data-price="600" selected>20cm x 20cm 以内 (A4) 600円</option>
+                                        <option value="30x30" data-price="1200">30cm x 30cm 以内 (A3) 1,200円</option>
+                                        <option value="40x40" data-price="1500">40cm x 40cm 以内 (A3超・特大) 1,500円</option>
+                                    </select>
+                                </div>
+                                <div id="back-size-wrap" class="hidden">
+                                    <span class="block text-[11px] font-bold text-brand-slate mb-1">背中のプリントサイズ</span>
+                                    <select id="back-size-select" onchange="calculateEstimate()" class="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-brand-sky focus:outline-none bg-white text-brand-dark text-sm font-bold transition-all">
+                                        <option value="a3" data-price="1200" selected>A4〜A3 以内（35cm x 35cm まで） 1,200円</option>
+                                        <option value="a3plus" data-price="1500">A3超・特大（40cm x 40cm まで） 1,500円</option>
+                                    </select>
+                                </div>
+                                <p class="text-[11px] text-brand-slate font-semibold" id="size-note">※プリント代は箇所ごと・サイズごとに加算されます</p>
                             </div>
                         </div>
 
@@ -1311,17 +1313,14 @@ function gtag_report_conversion(url) {
                                     <span id="res-wear-price">600円～</span>
                                 </div>
                                 <div class="flex justify-between text-xs text-slate-300">
-                                    <span>プリント基本加工費</span>
-                                    <span id="res-print-price">250円～</span>
+                                    <span>前面プリント</span>
+                                    <span id="res-print-price">600円～</span>
                                 </div>
                                 <div class="flex justify-between text-xs text-slate-300">
-                                    <span>箇所追加オプション</span>
+                                    <span>背中プリント</span>
                                     <span id="res-pos-price">0円～</span>
                                 </div>
-                                <div class="flex justify-between text-xs text-slate-300">
-                                    <span>サイズ追加オプション</span>
-                                    <span id="res-size-price">0円～</span>
-                                </div>
+                                
                                 <div class="flex justify-between text-xs text-white border-t border-slate-800 pt-2 font-bold">
                                     <span>1枚あたりの小計</span>
                                     <span id="res-unit-subtotal">850円～</span>
@@ -1749,13 +1748,14 @@ function gtag_report_conversion(url) {
         let currentWearPrice = 600;
 
         let currentPrintType = 'dtf';
-        let currentPrintPrice = 350;
+        const SILK_PRICE = 300; // 単色シルク：1箇所300円（版代なし）
 
         let currentPosition = 'front';
-        let currentPositionOptPrice = 0;
-
-        let currentSizeText = '20cm x 20cm 以内 (A4)';
-        let currentSizeOptPrice = 100;
+        // 正式単価（2026年12月）：前面 400円（A5以内）/600円（A4以内）、背中 1,200円（A3以内）/1,500円（A3超）
+        let frontPrice = 0;
+        let backPrice = 0;
+        let frontSizeText = '';
+        let backSizeText = '';
 
         let quantityInput = document.getElementById('quantity');
 
@@ -1775,9 +1775,8 @@ function gtag_report_conversion(url) {
             calculateEstimate();
         }
 
-        function selectPrintType(typeId, price) {
+        function selectPrintType(typeId) {
             currentPrintType = typeId;
-            currentPrintPrice = price;
 
             document.querySelectorAll('.print-btn').forEach(btn => {
                 btn.classList.remove('border-brand-sky');
@@ -1793,11 +1792,6 @@ function gtag_report_conversion(url) {
 
         function selectPosition(posId) {
             currentPosition = posId;
-            if (posId === 'both') {
-                currentPositionOptPrice = 500;
-            } else {
-                currentPositionOptPrice = 0;
-            }
 
             document.querySelectorAll('.pos-btn').forEach(btn => {
                 btn.classList.remove('border-brand-sky');
@@ -1812,14 +1806,25 @@ function gtag_report_conversion(url) {
         }
 
         function changeSizeSelect() {
-            const select = document.getElementById('size-select');
-            const selectedOption = select.options[select.selectedIndex];
-            currentSizeText = selectedOption.text;
-
-            // 各選択肢に設定されたdata-priceから追加料金を取得して反映
-            currentSizeOptPrice = parseInt(selectedOption.getAttribute('data-price')) || 0;
-
-            calculateEstimate();
+            const fs = document.getElementById('front-size-select');
+            const bs = document.getElementById('back-size-select');
+            const fo = fs.options[fs.selectedIndex];
+            const bo = bs.options[bs.selectedIndex];
+            const silk = currentPrintType === 'silk';
+            const useFront = currentPosition !== 'back';
+            const useBack = currentPosition !== 'front';
+            frontSizeText = fo.text.replace(/\s*[\d,]+円$/, '');
+            backSizeText = bo.text.replace(/\s*[\d,]+円$/, '');
+            frontPrice = useFront ? (silk ? SILK_PRICE : (parseInt(fo.getAttribute('data-price')) || 0)) : 0;
+            backPrice = useBack ? (silk ? SILK_PRICE : (parseInt(bo.getAttribute('data-price')) || 0)) : 0;
+            document.getElementById('front-size-wrap').classList.toggle('hidden', !useFront);
+            document.getElementById('back-size-wrap').classList.toggle('hidden', !useBack);
+            document.getElementById('pos-front-note').innerText = silk ? '300円/枚' : '400円～/枚';
+            document.getElementById('pos-back-note').innerText = silk ? '300円/枚' : '1,200円～/枚';
+            document.getElementById('pos-both-note').innerText = silk ? '600円/枚' : '1,600円～/枚';
+            document.getElementById('size-note').innerText = silk
+                ? '※単色シルクはサイズによらず1箇所300円です（10枚以下はフルカラー(DTF)でのご案内になります）'
+                : '※プリント代は箇所ごと・サイズごとに加算されます';
         }
 
         function changeQuantity(val) {
@@ -1847,7 +1852,8 @@ function gtag_report_conversion(url) {
     discountLabel.classList.add('hidden');
 }
 
-            const unitSubtotal = currentWearPrice + currentPrintPrice + currentPositionOptPrice + currentSizeOptPrice;
+            changeSizeSelect();
+            const unitSubtotal = currentWearPrice + frontPrice + backPrice;
 
           let discountPerUnit = 0;
 
@@ -1863,9 +1869,8 @@ if (qty >= 50) {
             const totalPrice = finalUnitSubtotal * qty;
 
             document.getElementById('res-wear-price').innerText = `${currentWearPrice.toLocaleString()}円～`;
-            document.getElementById('res-print-price').innerText = `${currentPrintPrice.toLocaleString()}円～`;
-            document.getElementById('res-pos-price').innerText = `+${currentPositionOptPrice.toLocaleString()}円～`;
-            document.getElementById('res-size-price').innerText = `+${currentSizeOptPrice.toLocaleString()}円～`;
+            document.getElementById('res-print-price').innerText = `${frontPrice.toLocaleString()}円～`;
+            document.getElementById('res-pos-price').innerText = `${backPrice.toLocaleString()}円～`;
             
             document.getElementById('res-unit-subtotal').innerText = `${unitSubtotal.toLocaleString()}円～`;
             document.getElementById('res-discount').innerText = `-${(discountPerUnit * qty).toLocaleString()}円～`;
@@ -1878,9 +1883,12 @@ if (qty >= 50) {
 
         function updateSummaryText(qty, total, unit) {
             const wearText = currentWear === 't-shirt' ? 'Tシャツ (600円～)' : currentWear === 'long-t' ? 'ロンT (1,000円～)' : 'パーカー (2,200円～)';
-            const printText = currentPrintType === 'dtf' ? 'フルカラー(DTF) (350円～)' : currentPrintType === 'inkjet' ? 'インクジェット (350円～)' : '単色(シルク) (250円～)';
-            const posText = currentPosition === 'front' ? '胸（前面のみ）' : currentPosition === 'back' ? '背中のみ' : '前面 ＋ 背中 (+500円～)';
-            const sizeText = currentSizeText;
+            const printText = currentPrintType === 'dtf' ? 'フルカラー(DTF)' : currentPrintType === 'inkjet' ? 'インクジェット' : '単色(シルク) (1箇所300円)';
+            const posText = currentPosition === 'front' ? `前面のみ (${frontPrice.toLocaleString()}円)` : currentPosition === 'back' ? `背中のみ (${backPrice.toLocaleString()}円)` : `前面 ＋ 背中 (前面${frontPrice.toLocaleString()}円＋背中${backPrice.toLocaleString()}円)`;
+            const sizeParts = [];
+            if (currentPosition !== 'back') sizeParts.push(`前面: ${frontSizeText}`);
+            if (currentPosition !== 'front') sizeParts.push(`背中: ${backSizeText}`);
+            const sizeText = sizeParts.join(' ／ ');
 
             let fileAttachmentText = "なし";
             if (uploadedFile) {
