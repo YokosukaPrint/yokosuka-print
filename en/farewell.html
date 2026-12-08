@@ -38,7 +38,7 @@
 <link rel="icon" href="/LOGO.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Yuji+Syuku&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
 <script src="https://cdn.tailwindcss.com"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you put our ship or unit logo on the shirt?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send us the logo your ship or unit uses and confirm your command allows its use. We keep it on file as your ship template, so the next farewell only needs a name and years."}},{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"About 7 to 10 business days after the design and order are confirmed. Rush is often possible for an extra fee. Tell us the date of the farewell or PCS when you ask for a quote."}},{"@type":"Question","name":"Can I order just one shirt?","acceptedAnswer":{"@type":"Answer","text":"Yes. One shirt for one shipmate is fine. Orders of 20 or more get a quantity discount."}},{"@type":"Question","name":"Can you write my name in kanji?","acceptedAnswer":{"@type":"Answer","text":"Yes. We pick kanji that sound like your name and have good meanings, send you two or three options with the meaning of each character, and print only the one you approve. A card explaining the meaning comes with the gift."}},{"@type":"Question","name":"Can you quote in US dollars?","acceptedAnswer":{"@type":"Answer","text":"Yes. We quote in USD or JPY and can invoice in either currency."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you put our ship or unit logo on the shirt?","acceptedAnswer":{"@type":"Answer","text":"Yes. Send us the logo your ship or unit uses and confirm your command allows its use. We keep it on file as your ship template, so the next farewell only needs a name and years."}},{"@type":"Question","name":"How long does it take?","acceptedAnswer":{"@type":"Answer","text":"About 7 to 10 business days after the design and order are confirmed. Rush is often possible for an extra fee. Tell us the date of the farewell or PCS when you ask for a quote."}},{"@type":"Question","name":"Can I order just one shirt?","acceptedAnswer":{"@type":"Answer","text":"Yes. One shirt for one shipmate is fine. Orders of 20 or more get a quantity discount."}},{"@type":"Question","name":"Can you write my name in kanji?","acceptedAnswer":{"@type":"Answer","text":"Yes. We pick kanji that sound like your name and have good meanings, send you two or three options with the meaning of each character, and print only the one you approve. It can be a small spot on any shirt, such as the back of the neck, or the main design on the back. A meaning card can come with it."}},{"@type":"Question","name":"Can you quote in US dollars?","acceptedAnswer":{"@type":"Answer","text":"Yes. We quote in USD or JPY and can invoice in either currency."}}]}</script>
 <style>
   .wave-bg{background-image:radial-gradient(circle at 20% 120%,rgba(255,255,255,.06) 0 40%,transparent 41%),radial-gradient(circle at 80% 130%,rgba(255,255,255,.05) 0 45%,transparent 46%)}
   .kanji{writing-mode:vertical-rl;letter-spacing:.2em}
@@ -103,6 +103,12 @@
       <li>✓ A meaning card comes with the gift, so they can tell the story back home</li>
       <li>✓ Katakana spelling included too</li>
     </ul>
+    <h3 class="font-bold text-lg mt-7 mb-3">Two ways to wear it</h3>
+    <div class="grid sm:grid-cols-2 gap-3 text-sm">
+      <div class="border border-white/20 rounded-xl p-4"><strong class="block mb-1">Small spot</strong><span class="text-sky-100/80">A small vertical name with a red seal, added to any design. Back of the neck (our favorite), next to the chest logo, front hem or sleeve.</span><span class="block mt-2 font-bold">+¥800 per shirt <span class="font-normal text-sky-100/70">(~$5)</span></span></div>
+      <div class="border border-white/20 rounded-xl p-4"><strong class="block mb-1">Big on the back</strong><span class="text-sky-100/80">The kanji name is the main design: brush lettering, readings and meanings on the back.</span><span class="block mt-2 font-bold">Quoted with your design</span></div>
+    </div>
+    <p class="text-xs text-sky-100/60 mt-3">Meaning card +¥300 per name (~$2). Works on unit shirts and team uniforms too.</p>
   </div>
   <figure class="mx-auto w-full max-w-sm bg-[#f7f1e3] text-[#121826] rounded-xl p-6 shadow-2xl" aria-label="Sample meaning card for the name Smith">
     <div class="flex justify-between items-start">
@@ -176,7 +182,16 @@
       <label class="block"><span class="text-sm font-bold">Needed by</span><input id="fDate" type="date" class="mt-1 w-full border border-stone-300 rounded-xl px-3 py-2.5"></label>
     </div>
     <fieldset class="space-y-2"><legend class="text-sm font-bold mb-1">Extras</legend>
-      <label class="flex items-center gap-2 text-sm"><input id="fKana" type="checkbox"> Name in kanji with a meaning card (we send options to approve first)</label>
+      <label class="block text-sm"><span class="block mb-1">Name in kanji <span class="text-slate-500">(we send options to approve first)</span></span>
+        <select id="fKanji" class="w-full sm:w-auto border border-stone-300 rounded-xl px-3 py-2.5 bg-white">
+          <option value="">No, thanks</option>
+          <option>Small spot – back of the neck (recommended)</option>
+          <option>Small spot – next to the chest logo</option>
+          <option>Small spot – front hem</option>
+          <option>Small spot – sleeve</option>
+          <option>Big on the back (main design)</option>
+        </select></label>
+      <label class="flex items-center gap-2 text-sm"><input id="fCard" type="checkbox"> Add a kanji meaning card</label>
       <label class="flex items-center gap-2 text-sm"><input id="fTag" type="checkbox"> “Printed in Yokosuka” inside-neck label</label>
       <label class="flex items-center gap-2 text-sm"><input id="fWrap" type="checkbox"> Japanese-style gift wrap</label>
     </fieldset>
@@ -194,7 +209,7 @@
   <details class="bg-white border border-stone-200 rounded-2xl p-5"><summary class="cursor-pointer font-bold">Can you put our ship or unit logo on the shirt?</summary><p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. Send us the logo your ship or unit uses and confirm your command allows its use. We keep it on file as your ship template, so the next farewell only needs a name and years.</p></details>
   <details class="bg-white border border-stone-200 rounded-2xl p-5"><summary class="cursor-pointer font-bold">How long does it take?</summary><p class="mt-3 text-sm text-slate-600 leading-relaxed">About 7 to 10 business days after the design and order are confirmed. Rush is often possible for an extra fee. Tell us the date of the farewell or PCS when you ask for a quote.</p></details>
   <details class="bg-white border border-stone-200 rounded-2xl p-5"><summary class="cursor-pointer font-bold">Can I order just one shirt?</summary><p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. One shirt for one shipmate is fine. Orders of 20 or more get a quantity discount.</p></details>
-  <details class="bg-white border border-stone-200 rounded-2xl p-5"><summary class="cursor-pointer font-bold">Can you write my name in kanji?</summary><p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. We pick kanji that sound like your name and have good meanings, send you two or three options with the meaning of each character, and print only the one you approve. A card explaining the meaning comes with the gift.</p></details>
+  <details class="bg-white border border-stone-200 rounded-2xl p-5"><summary class="cursor-pointer font-bold">Can you write my name in kanji?</summary><p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. We pick kanji that sound like your name and have good meanings, send you two or three options with the meaning of each character, and print only the one you approve. It can be a small spot on any shirt (for example the back of the neck) or the main design on the back. A meaning card can come with it.</p></details>
   <details class="bg-white border border-stone-200 rounded-2xl p-5"><summary class="cursor-pointer font-bold">Can you quote in US dollars?</summary><p class="mt-3 text-sm text-slate-600 leading-relaxed">Yes. We quote in USD or JPY and can invoice in either currency.</p></details>
 </div></div></section>
 </main>
@@ -234,7 +249,7 @@
     var up=(file&&/^image\//.test(file.type)&&file.size<=10*1024*1024)?uploadImage(file).catch(function(){return 'Upload failed'}):Promise.resolve('');
     up.then(function(url){
       var src={};try{src=JSON.parse(localStorage.getItem('yp_src')||'{}')}catch(x){}
-      var extras=[$('fKana').checked?'漢字名＋意味カード':'',$('fTag').checked?'Printed in Yokosuka label':'',$('fWrap').checked?'Gift wrap':''].filter(Boolean).join(', ')||'None';
+      var extras=[$('fKanji').value?'漢字名: '+$('fKanji').value:'',$('fCard').checked?'漢字の意味カード':'',$('fTag').checked?'Printed in Yokosuka label':'',$('fWrap').checked?'Gift wrap':''].filter(Boolean).join(', ')||'None';
       var fd=new FormData();
       fd.append('_subject','【YokosukaPrint EN・送別ギフト】'+($('fShip').value.trim()||'艦名なし')+' / '+$('fName').value.trim());
       fd.append('_gotcha',$('fHp').value);
